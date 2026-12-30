@@ -63,7 +63,7 @@
 </h3>
 
 <p align="center">
-  <img src="claw.svg?ts=52540703726" alt="Claw machine grabbing my contributions" width="100%" />
+  <img src="claw.svg?ts=52760337595" alt="Claw machine grabbing my contributions" width="100%" />
 </p>
 
 <br />
